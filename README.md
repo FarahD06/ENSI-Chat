@@ -17,4 +17,12 @@ To run the React frontend :
   cd ensichat-front
   npm start
 
+## Contributors
+This project is a collaborative effort between:
+- Farah Demni (me!)
+- Samar Ghachem (my teammate!)
+
+We worked together to develop ENSIChat, combining our skills to create this tool for the ENSI community. All code and contributions are the result of our joint work.
+
+
 
